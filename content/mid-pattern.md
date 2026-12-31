@@ -1,0 +1,5 @@
+"Mid-pattern awareness means noticing a pattern while it is still forming — in the middle of the moment — rather than only seeing it after it has already run its course. Each pattern is a habit of the mind that pulls us away from the body and the present. Watching them week by week, without judging them, loosens their grip: what is seen clearly can no longer run unseen. That is how awareness itself becomes spiritual growth — not by adding more knowledge, but by catching the mind's old moves as they happen and returning to the body and the present."
+
+**MY WEEKLY PSYCHOLOGICAL OBSERVATION — Patterns to be monitored:**
+
+Defensiveness, Expectations, Irritability, Need for recognition, Self-justification, Superiority, Comparison, Fear of being wrong, Possessiveness, Resentment, Blame, Approval seeking, Need for control, Financial insecurity, Status attachment, Fear of uncertainty, Overthinking, Perfectionism, Judgement, Procrastination, Impatience, Mental preoccupation, Spiritual ego, Knowledge without practice, Dependency.
